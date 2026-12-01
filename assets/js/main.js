@@ -11,6 +11,12 @@
   var burger = document.getElementById('burger');
   var menu = document.getElementById('menu');
   var menuClose = document.getElementById('menuClose');
+  if (menuClose) {
+  menuClose.addEventListener('click', function () {
+    burger.classList.remove('open');
+    menu.classList.remove('open');
+  });
+                                     }
 
   function closeMenu() {
     if (burger) burger.classList.remove('open');
