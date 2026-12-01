@@ -62,6 +62,7 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 .burger.open span{background:transparent}
 .burger.open span::before{top:0;transform:rotate(45deg)}
 .burger.open span::after{top:0;transform:rotate(-45deg)}
+.menu-close{display:none}
 
 /* ---------- Hero ---------- */
 .hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;padding:120px 0 90px;
@@ -90,9 +91,9 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 /* ---------- About ---------- */
 .about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
 .about .photos{position:relative;padding-bottom:60px}
-.about .photos img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16 / 9;object-fit:cover}
-.about .photos .p1{width:88%;height:auto}
-.about .photos .p2{position:absolute;right:0;bottom:0;width:58%;height:auto;border:8px solid var(--cream)}
+.about .photos img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:240px;object-fit:cover}
+.about .photos .p1{width:88%}
+.about .photos .p2{position:absolute;right:0;bottom:0;width:58%;height:175px;border:8px solid var(--cream)}
 .about .badge{position:absolute;left:-10px;top:20px;background:var(--gold);color:var(--teal-deep);padding:14px 20px;border-radius:16px;font-weight:700;box-shadow:var(--shadow);line-height:1.2;font-size:.9rem;z-index:2}
 .about .badge b{display:block;font-family:var(--font-head);font-size:1.6rem}
 .checks{margin:24px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
@@ -105,8 +106,9 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 .room{background:var(--cream);border-radius:28px;overflow:hidden;box-shadow:var(--shadow);transition:.4s;display:flex;flex-direction:column}
 .room:hover{transform:translateY(-8px)}
 .room .imgs{display:grid;grid-template-columns:1.4fr 1fr;gap:6px;align-items:stretch}
-.room .imgs img{width:100%;height:100%;aspect-ratio:16 / 9;object-fit:cover;cursor:zoom-in}
+.room .imgs img{width:100%;height:190px;object-fit:cover;cursor:zoom-in}
 .room .imgs .stack{display:grid;grid-template-rows:1fr 1fr;gap:6px}
+.room .imgs .stack img{height:92px}
 .room .body{padding:30px}
 .room h3{font-family:var(--font-head);font-size:1.7rem;margin-bottom:8px}
 .room p{color:var(--muted);font-size:.96rem;margin-bottom:18px}
@@ -128,8 +130,8 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 /* ---------- Restaurant ---------- */
 .resto .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,6vw,80px);align-items:center}
 .resto .pic{position:relative;padding-bottom:36px}
-.resto .pic img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16 / 9;object-fit:cover}
-.resto .pic .float{position:absolute;right:-14px;bottom:0;width:48%;height:auto;border:8px solid var(--cream);border-radius:var(--radius)}
+.resto .pic img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:240px;object-fit:cover}
+.resto .pic .float{position:absolute;right:-14px;bottom:0;width:48%;height:150px;border:8px solid var(--cream);border-radius:var(--radius)}
 .menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
 .menu-box{background:#fff;border-radius:20px;padding:24px;box-shadow:0 10px 30px -18px rgba(0,0,0,.3);border-top:4px solid var(--gold)}
 .menu-box h4{font-family:var(--font-head);font-size:1.2rem;color:var(--teal);margin-bottom:12px}
@@ -160,7 +162,7 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 .gallery .lead{color:#c9dcda}
 .g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .g-grid figure{margin-bottom:0;position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in}
-.g-grid img{width:100%;aspect-ratio:16 / 9;object-fit:cover;transition:.6s}
+.g-grid img{width:100%;height:175px;object-fit:cover;transition:.6s}
 .g-grid figure:hover img{transform:scale(1.07)}
 .g-grid figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:.85rem;font-weight:500;opacity:0;transform:translateY(10px);transition:.35s}
 .g-grid figure:hover figcaption{opacity:1;transform:none}
@@ -234,9 +236,12 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
 }
 @media(max-width:860px){
   .burger{display:block}
-  .menu{position:fixed;inset:0 0 0 auto;width:min(310px,82%);background:var(--teal-deep);flex-direction:column;align-items:flex-start;justify-content:center;gap:22px;padding:40px;transform:translateX(100%);transition:.4s;box-shadow:-20px 0 50px rgba(0,0,0,.4)}
+  .menu{position:fixed;inset:0 0 0 auto;width:min(310px,82%);background:var(--gold);color:var(--teal-deep);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;padding:78px 28px 36px;overflow-y:auto;transform:translateX(100%);transition:.4s;box-shadow:-20px 0 50px rgba(0,0,0,.4)}
   .menu.open{transform:none}
-  .menu a{font-size:1.1rem}
+  .menu a{color:var(--teal-deep);font-size:1.08rem;font-weight:600}
+  .menu a::after{background:var(--teal-deep)}
+  .menu .btn-gold{background:var(--teal-deep);color:var(--gold)}
+  .menu-close{display:grid;place-items:center;position:fixed;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(6,48,45,.35);background:rgba(255,255,255,.55);color:var(--teal-deep);font-size:1.15rem;font-weight:700;cursor:pointer;z-index:920}
   .about .wrap,.resto .wrap,.loc .wrap{grid-template-columns:1fr}
   .about .photos .p1{width:100%}
   .about .photos .p2{width:65%}
@@ -247,59 +252,17 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
 }
 @media(max-width:620px){
   .amen-grid,.svc-grid,.why .grid,.menu-cols,.checks,.g-grid{grid-template-columns:1fr}
+  .about .photos img,.resto .pic img{height:190px}
+  .about .photos .p2{height:145px}
+  .resto .pic .float{height:125px}
   .room .imgs{grid-template-columns:1fr}
+  .room .imgs img{height:175px}
   .room .imgs .stack{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .room .imgs .stack img{height:110px}
+  .g-grid img{height:155px}
   .resto .pic .float{right:0;width:55%}
   .hero .cta .btn{flex:1 1 100%;justify-content:center}
   .fab a{width:56px;height:56px}
   .cta-final{background-attachment:scroll}
 }
-
-/* Mobile side menu: Golden background + Top-right X button */
-@media (max-width: 860px) {
-  .nav .menu {
-    background: var(--gold);
-    color: var(--teal-deep);
-    padding-top: 76px;
-    justify-content: flex-start;
-    overflow-y: auto;
-  }
-
-  .nav .menu a {
-    color: var(--teal-deep);
-    font-weight: 600;
-  }
-
-  .nav .menu a::after {
-    background: var(--teal-deep);
-  }
-
-  .nav .menu .btn-gold {
-    background: var(--teal-deep);
-    color: var(--gold);
-  }
-
-  .menu-close {
-    position: absolute;
-    top: 18px;
-    right: 18px;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: 1.5px solid rgba(6, 48, 45, 0.35);
-    background: rgba(255, 255, 255, 0.45);
-    color: var(--teal-deep);
-    font-size: 20px;
-    font-weight: 700;
-    line-height: 1;
-    display: grid;
-    place-items: center;
-    cursor: pointer;
-  }
-}
-
-@media (min-width: 861px) {
-  .menu-close {
-    display: none;
-  }
-}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
