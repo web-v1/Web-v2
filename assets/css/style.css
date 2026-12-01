@@ -254,41 +254,51 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
   .fab a{width:56px;height:56px}
   .cta-final{background-attachment:scroll}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
-/* Mobile / Side Menu Golden Background & Layout */
-.nav .menu {
-  background: #e5b13a; /* Golden background */
-  color: #06302d;     /* Dark teal text for clear reading on gold */
-  padding-top: 72px;  /* Top space for close button */
+/* Mobile side menu: Golden background + Top-right X button */
+@media (max-width: 860px) {
+  .nav .menu {
+    background: var(--gold);
+    color: var(--teal-deep);
+    padding-top: 76px;
+    justify-content: flex-start;
+    overflow-y: auto;
+  }
+
+  .nav .menu a {
+    color: var(--teal-deep);
+    font-weight: 600;
+  }
+
+  .nav .menu a::after {
+    background: var(--teal-deep);
+  }
+
+  .nav .menu .btn-gold {
+    background: var(--teal-deep);
+    color: var(--gold);
+  }
+
+  .menu-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(6, 48, 45, 0.35);
+    background: rgba(255, 255, 255, 0.45);
+    color: var(--teal-deep);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+  }
 }
 
-.nav .menu a {
-  color: #06302d;
-}
-
-/* Top-right X Close Button inside Side Menu */
-.menu-close {
-  position: absolute;
-  top: 18px;
-  right: 18px;
-  width: 40px;
-  height: 40px;
-  border: 1.5px solid rgba(6, 48, 45, 0.25);
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.35);
-  color: #06302d;
-  font-size: 20px;
-  font-weight: 700;
-  line-height: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
-
-/* Desktop par X button chhupa rakhein */
-@media (min-width: 900px) {
+@media (min-width: 861px) {
   .menu-close {
     display: none;
   }
