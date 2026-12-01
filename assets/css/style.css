@@ -89,11 +89,11 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 
 /* ---------- About ---------- */
 .about .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
-.about .photos{position:relative;padding-bottom:70px}
-.about .photos img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover}
-.about .photos .p1{width:78%;height:480px}
-.about .photos .p2{position:absolute;right:0;bottom:0;width:52%;height:290px;border:8px solid var(--cream)}
-.about .badge{position:absolute;left:-10px;top:30px;background:var(--gold);color:var(--teal-deep);padding:14px 20px;border-radius:16px;font-weight:700;box-shadow:var(--shadow);line-height:1.2;font-size:.9rem}
+.about .photos{position:relative;padding-bottom:60px}
+.about .photos img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16 / 9;object-fit:cover}
+.about .photos .p1{width:88%;height:auto}
+.about .photos .p2{position:absolute;right:0;bottom:0;width:58%;height:auto;border:8px solid var(--cream)}
+.about .badge{position:absolute;left:-10px;top:20px;background:var(--gold);color:var(--teal-deep);padding:14px 20px;border-radius:16px;font-weight:700;box-shadow:var(--shadow);line-height:1.2;font-size:.9rem;z-index:2}
 .about .badge b{display:block;font-family:var(--font-head);font-size:1.6rem}
 .checks{margin:24px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
 .checks li{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.95rem}
@@ -104,8 +104,8 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 .room-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:34px}
 .room{background:var(--cream);border-radius:28px;overflow:hidden;box-shadow:var(--shadow);transition:.4s;display:flex;flex-direction:column}
 .room:hover{transform:translateY(-8px)}
-.room .imgs{display:grid;grid-template-columns:1.4fr 1fr;gap:6px;height:340px}
-.room .imgs img{width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.room .imgs{display:grid;grid-template-columns:1.4fr 1fr;gap:6px;align-items:stretch}
+.room .imgs img{width:100%;height:100%;aspect-ratio:16 / 9;object-fit:cover;cursor:zoom-in}
 .room .imgs .stack{display:grid;grid-template-rows:1fr 1fr;gap:6px}
 .room .body{padding:30px}
 .room h3{font-family:var(--font-head);font-size:1.7rem;margin-bottom:8px}
@@ -127,9 +127,9 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 
 /* ---------- Restaurant ---------- */
 .resto .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,6vw,80px);align-items:center}
-.resto .pic{position:relative}
-.resto .pic img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:440px;object-fit:cover}
-.resto .pic .float{position:absolute;right:-14px;bottom:-26px;width:44%;height:200px;border:8px solid var(--cream);border-radius:var(--radius)}
+.resto .pic{position:relative;padding-bottom:36px}
+.resto .pic img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16 / 9;object-fit:cover}
+.resto .pic .float{position:absolute;right:-14px;bottom:0;width:48%;height:auto;border:8px solid var(--cream);border-radius:var(--radius)}
 .menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
 .menu-box{background:#fff;border-radius:20px;padding:24px;box-shadow:0 10px 30px -18px rgba(0,0,0,.3);border-top:4px solid var(--gold)}
 .menu-box h4{font-family:var(--font-head);font-size:1.2rem;color:var(--teal);margin-bottom:12px}
@@ -158,16 +158,16 @@ section{padding:clamp(70px,10vw,120px) 0;position:relative}
 /* ---------- Gallery ---------- */
 .gallery{background:var(--teal-deep);color:#fff}
 .gallery .lead{color:#c9dcda}
-.g-grid{columns:3 280px;column-gap:16px}
-.g-grid figure{break-inside:avoid;margin-bottom:16px;position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in}
-.g-grid img{width:100%;transition:.6s}
+.g-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g-grid figure{margin-bottom:0;position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in}
+.g-grid img{width:100%;aspect-ratio:16 / 9;object-fit:cover;transition:.6s}
 .g-grid figure:hover img{transform:scale(1.07)}
 .g-grid figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:.85rem;font-weight:500;opacity:0;transform:translateY(10px);transition:.35s}
 .g-grid figure:hover figcaption{opacity:1;transform:none}
 .video-block{margin-top:70px}
 .video-block h3{font-family:var(--font-head);font-size:clamp(1.6rem,3.4vw,2.4rem);margin-bottom:10px}
-.video-wrap{margin-top:26px;border-radius:26px;overflow:hidden;border:2px solid rgba(232,184,74,.5);box-shadow:0 30px 70px -20px rgba(0,0,0,.7);background:#000;max-width:480px;margin-inline:auto}
-.video-wrap video{width:100%;max-height:78vh;background:#000}
+.video-wrap{margin-top:26px;border-radius:26px;overflow:hidden;border:2px solid rgba(232,184,74,.5);box-shadow:0 30px 70px -20px rgba(0,0,0,.7);background:#000;max-width:640px;margin-inline:auto}
+.video-wrap video{width:100%;aspect-ratio:16 / 9;object-fit:cover;background:#000}
 .video-note{margin-top:14px;font-size:.88rem;opacity:.8}
 .video-note a{color:var(--gold);text-decoration:underline}
 
@@ -230,6 +230,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
   .amen-grid{grid-template-columns:repeat(2,1fr)}
   .svc-grid,.why .grid{grid-template-columns:repeat(2,1fr)}
   .room-grid{grid-template-columns:1fr}
+  .g-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:860px){
   .burger{display:block}
@@ -237,17 +238,18 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
   .menu.open{transform:none}
   .menu a{font-size:1.1rem}
   .about .wrap,.resto .wrap,.loc .wrap{grid-template-columns:1fr}
-  .about .photos .p1{height:380px}
-  .about .photos .p2{height:220px}
+  .about .photos .p1{width:100%}
+  .about .photos .p2{width:65%}
   .strip .grid{grid-template-columns:repeat(2,1fr)}
   .strip .item:nth-child(2){border-right:none}
   .strip .item:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.08)}
   footer .grid{grid-template-columns:1fr}
 }
 @media(max-width:620px){
-  .amen-grid,.svc-grid,.why .grid,.menu-cols,.checks{grid-template-columns:1fr}
-  .room .imgs{height:260px}
-  .resto .pic .float{right:0}
+  .amen-grid,.svc-grid,.why .grid,.menu-cols,.checks,.g-grid{grid-template-columns:1fr}
+  .room .imgs{grid-template-columns:1fr}
+  .room .imgs .stack{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .resto .pic .float{right:0;width:55%}
   .hero .cta .btn{flex:1 1 100%;justify-content:center}
   .fab a{width:56px;height:56px}
   .cta-final{background-attachment:scroll}
