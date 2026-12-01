@@ -255,3 +255,41 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
   .cta-final{background-attachment:scroll}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Mobile / Side Menu Golden Background & Layout */
+.nav .menu {
+  background: #e5b13a; /* Golden background */
+  color: #06302d;     /* Dark teal text for clear reading on gold */
+  padding-top: 72px;  /* Top space for close button */
+}
+
+.nav .menu a {
+  color: #06302d;
+}
+
+/* Top-right X Close Button inside Side Menu */
+.menu-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid rgba(6, 48, 45, 0.25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+  color: #06302d;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Desktop par X button chhupa rakhein */
+@media (min-width: 900px) {
+  .menu-close {
+    display: none;
+  }
+}
