@@ -236,12 +236,61 @@ footer .copy{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;text-ali
 }
 @media(max-width:860px){
   .burger{display:block}
-  .menu{position:fixed;inset:0 0 0 auto;width:min(310px,82%);background:var(--gold);color:var(--teal-deep);flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;padding:78px 28px 36px;overflow-y:auto;transform:translateX(100%);transition:.4s;box-shadow:-20px 0 50px rgba(0,0,0,.4)}
-  .menu.open{transform:none}
-  .menu a{color:var(--teal-deep);font-size:1.08rem;font-weight:600}
+  .menu{
+    position:fixed;
+    top:0;
+    right:0;
+    bottom:0;
+    left:auto;
+    width:min(310px,82%);
+    height:100vh;
+    height:100dvh;
+    background:var(--gold);
+    color:var(--teal-deep);
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    justify-content:flex-start;
+    gap:20px;
+    padding:76px 28px 36px;
+    overflow-y:auto;
+    transform:translateX(100%);
+    transition:.35s ease;
+    box-shadow:-20px 0 50px rgba(0,0,0,.35);
+    z-index:950;
+  }
+  .menu.open{transform:translateX(0)}
+  .menu a{
+    color:var(--teal-deep);
+    font-size:1.08rem;
+    font-weight:600;
+    width:100%;
+    text-align:left;
+  }
   .menu a::after{background:var(--teal-deep)}
-  .menu .btn-gold{background:var(--teal-deep);color:var(--gold)}
-  .menu-close{display:grid;place-items:center;position:fixed;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(6,48,45,.35);background:rgba(255,255,255,.55);color:var(--teal-deep);font-size:1.15rem;font-weight:700;cursor:pointer;z-index:920}
+  .menu .btn-gold{
+    background:var(--teal-deep);
+    color:var(--gold);
+    width:auto;
+    margin-top:6px;
+  }
+  .menu-close{
+    display:grid;
+    place-items:center;
+    position:fixed;
+    top:16px;
+    right:16px;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:1.5px solid rgba(6,48,45,.35);
+    background:rgba(255,255,255,.65);
+    color:var(--teal-deep);
+    font-size:1.15rem;
+    font-weight:700;
+    cursor:pointer;
+    z-index:960;
+  }
   .about .wrap,.resto .wrap,.loc .wrap{grid-template-columns:1fr}
   .about .photos .p1{width:100%}
   .about .photos .p2{width:65%}
